@@ -8,6 +8,8 @@
   # set once, bump carefully
   home.stateVersion = "26.05";
 
+  home.enableNixpkgsReleaseCheck = false;
+
   home.packages = with pkgs; [
     antidote
     bat
